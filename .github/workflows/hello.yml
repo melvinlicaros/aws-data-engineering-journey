@@ -1,0 +1,20 @@
+name: Hello Practice
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on:  ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v5
+
+      - name: Say hello
+        run:  echo "Hello from Github Actions!"
+
+      - name: Where am I
+        run:  |
+          date
+          ls
+          python  --version
