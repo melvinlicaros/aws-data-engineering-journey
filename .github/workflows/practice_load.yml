@@ -2,6 +2,8 @@ name: Practice Load
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "37 22 * * *"
 
 jobs:
   load-practice:
