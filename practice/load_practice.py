@@ -22,7 +22,7 @@ cur = conn.cursor()
 today = date.today().isoformat()
 full_path = os.path.abspath(FILE)
 cur.execute(f"PUT file://{full_path} @PRACTICE_STAGE/{today}/ AUTO_COMPRESS=FALSE")  # [6] stage name
-print("Uploaded:", FILE)
+print(cur.fetchall())      # dati: print("Uploaded:", FILE)
 
 # 2. COPY INTO: stage -> table
 cur.execute("""
